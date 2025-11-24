@@ -1,0 +1,11 @@
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\bin\Debug\net8.0\EM.Seller.Infrastructure.deps.json
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\bin\Debug\net8.0\EM.Seller.Infrastructure.dll
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\bin\Debug\net8.0\EM.Seller.Infrastructure.pdb
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\obj\Debug\net8.0\EM.Seller.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\obj\Debug\net8.0\EM.Seller.Infrastructure.AssemblyInfoInputs.cache
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\obj\Debug\net8.0\EM.Seller.Infrastructure.AssemblyInfo.cs
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\obj\Debug\net8.0\EM.Seller.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\obj\Debug\net8.0\EM.Seller.Infrastructure.dll
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\obj\Debug\net8.0\refint\EM.Seller.Infrastructure.dll
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\obj\Debug\net8.0\EM.Seller.Infrastructure.pdb
+D:\Dotnet\mytech\EventMgmt\Services\Seller\EM.Seller.Infrastructure\obj\Debug\net8.0\ref\EM.Seller.Infrastructure.dll

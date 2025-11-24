@@ -1,0 +1,6 @@
+@EM.ProductAdmin.API_HostAddress = http://localhost:5286
+
+GET {{EM.ProductAdmin.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

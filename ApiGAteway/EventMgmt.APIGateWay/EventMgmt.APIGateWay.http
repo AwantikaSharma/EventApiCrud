@@ -1,0 +1,6 @@
+@EventMgmt.APIGateWay_HostAddress = http://localhost:5014
+
+GET {{EventMgmt.APIGateWay_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EM.Buyer.Infrastructure/1.0.0": {
+        "runtime": {
+          "EM.Buyer.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EM.Buyer.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

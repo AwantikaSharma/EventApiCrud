@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dotnet\\mytech\\EventMgmt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC61BA9C-440E-498E-9ACC-E081345931DB}|Services\\Buyer\\EM.Buyer.Infrastructure\\EM.Buyer.Infrastructure.csproj|d:\\dotnet\\mytech\\eventmgmt\\services\\buyer\\em.buyer.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC61BA9C-440E-498E-9ACC-E081345931DB}|Services\\Buyer\\EM.Buyer.Infrastructure\\EM.Buyer.Infrastructure.csproj|solutionrelative:services\\buyer\\em.buyer.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B226DC-BDE4-4DA9-BAC2-1B222314C188}|Services\\Buyer\\EM.Buyer.Application\\EM.Buyer.Application.csproj|d:\\dotnet\\mytech\\eventmgmt\\services\\buyer\\em.buyer.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B226DC-BDE4-4DA9-BAC2-1B222314C188}|Services\\Buyer\\EM.Buyer.Application\\EM.Buyer.Application.csproj|solutionrelative:services\\buyer\\em.buyer.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E5DFBBA-AAFF-4DFE-AD9D-C819C97E86DD}|Services\\Buyer\\EM.Buyer.Domain\\EM.Buyer.Domain.csproj|d:\\dotnet\\mytech\\eventmgmt\\services\\buyer\\em.buyer.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E5DFBBA-AAFF-4DFE-AD9D-C819C97E86DD}|Services\\Buyer\\EM.Buyer.Domain\\EM.Buyer.Domain.csproj|solutionrelative:services\\buyer\\em.buyer.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077EE900-AC66-4D4B-8720-FC8AC1350044}|Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\EM.ProductAdmin.Infrastructure.csproj|d:\\dotnet\\mytech\\eventmgmt\\services\\productadmin\\em.productadmin.infrastructure\\em.productadmin.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{077EE900-AC66-4D4B-8720-FC8AC1350044}|Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\EM.ProductAdmin.Infrastructure.csproj|solutionrelative:services\\productadmin\\em.productadmin.infrastructure\\em.productadmin.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B8309C-3E81-475F-98AD-2E88350749D5}|Tests\\ProductAdmin\\EM.ProductAdmin.Test\\EM.ProductAdmin.Test.csproj|d:\\dotnet\\mytech\\eventmgmt\\tests\\productadmin\\em.productadmin.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B8309C-3E81-475F-98AD-2E88350749D5}|Tests\\ProductAdmin\\EM.ProductAdmin.Test\\EM.ProductAdmin.Test.csproj|solutionrelative:tests\\productadmin\\em.productadmin.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B97B9994-C3C3-4C0C-944B-3E0D30DE874B}|Tests\\Seller\\EM.Seller.Test\\EM.Seller.Test.csproj|d:\\dotnet\\mytech\\eventmgmt\\tests\\seller\\em.seller.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B97B9994-C3C3-4C0C-944B-3E0D30DE874B}|Tests\\Seller\\EM.Seller.Test\\EM.Seller.Test.csproj|solutionrelative:tests\\seller\\em.seller.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B97B9994-C3C3-4C0C-944B-3E0D30DE874B}|Tests\\Seller\\EM.Seller.Test\\EM.Seller.Test.csproj|d:\\dotnet\\mytech\\eventmgmt\\tests\\seller\\em.seller.test\\em.seller.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B97B9994-C3C3-4C0C-944B-3E0D30DE874B}|Tests\\Seller\\EM.Seller.Test\\EM.Seller.Test.csproj|solutionrelative:tests\\seller\\em.seller.test\\em.seller.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B8309C-3E81-475F-98AD-2E88350749D5}|Tests\\ProductAdmin\\EM.ProductAdmin.Test\\EM.ProductAdmin.Test.csproj|d:\\dotnet\\mytech\\eventmgmt\\tests\\productadmin\\em.productadmin.test\\em.productadmin.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F9B8309C-3E81-475F-98AD-2E88350749D5}|Tests\\ProductAdmin\\EM.ProductAdmin.Test\\EM.ProductAdmin.Test.csproj|solutionrelative:tests\\productadmin\\em.productadmin.test\\em.productadmin.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5DF8D4-FC64-43F4-80E7-7D181AB34790}|Tests\\Buyer\\EM.Buyer.Test\\EM.Buyer.Test.csproj|d:\\dotnet\\mytech\\eventmgmt\\tests\\buyer\\em.buyer.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5DF8D4-FC64-43F4-80E7-7D181AB34790}|Tests\\Buyer\\EM.Buyer.Test\\EM.Buyer.Test.csproj|solutionrelative:tests\\buyer\\em.buyer.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0BDEED6-9908-45BF-9787-972F217B78EF}|Services\\Seller\\EM.Seller.Infrastructure\\EM.Seller.Infrastructure.csproj|d:\\dotnet\\mytech\\eventmgmt\\services\\seller\\em.seller.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0BDEED6-9908-45BF-9787-972F217B78EF}|Services\\Seller\\EM.Seller.Infrastructure\\EM.Seller.Infrastructure.csproj|solutionrelative:services\\seller\\em.seller.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42DFB05-A9C6-4EF0-B965-367D535B0C0D}|Services\\Seller\\EM.Seller.Domain\\EM.Seller.Domain.csproj|d:\\dotnet\\mytech\\eventmgmt\\services\\seller\\em.seller.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42DFB05-A9C6-4EF0-B965-367D535B0C0D}|Services\\Seller\\EM.Seller.Domain\\EM.Seller.Domain.csproj|solutionrelative:services\\seller\\em.seller.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077EE900-AC66-4D4B-8720-FC8AC1350044}|Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\EM.ProductAdmin.Infrastructure.csproj|d:\\dotnet\\mytech\\eventmgmt\\services\\productadmin\\em.productadmin.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077EE900-AC66-4D4B-8720-FC8AC1350044}|Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\EM.ProductAdmin.Infrastructure.csproj|solutionrelative:services\\productadmin\\em.productadmin.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8406E1DC-EC46-4E68-B411-E5332195D92D}|Services\\Seller\\EM.Seller.Application\\EM.Seller.Application.csproj|d:\\dotnet\\mytech\\eventmgmt\\services\\seller\\em.seller.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8406E1DC-EC46-4E68-B411-E5332195D92D}|Services\\Seller\\EM.Seller.Application\\EM.Seller.Application.csproj|solutionrelative:services\\seller\\em.seller.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Dotnet\\mytech\\EventMgmt\\ProductAdmin\\EM.ProductAdmin.Application\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductAdmin\\EM.ProductAdmin.Application\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Dotnet\\mytech\\EventMgmt\\ProductAdmin\\EM.ProductAdmin.Domain\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductAdmin\\EM.ProductAdmin.Domain\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 212,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Buyer\\EM.Buyer.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Services\\Buyer\\EM.Buyer.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Buyer\\EM.Buyer.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Services\\Buyer\\EM.Buyer.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:55:59.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Buyer\\EM.Buyer.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "Services\\Buyer\\EM.Buyer.Application\\Class1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Buyer\\EM.Buyer.Application\\Class1.cs",
+              "RelativeToolTip": "Services\\Buyer\\EM.Buyer.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:54:59.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Buyer\\EM.Buyer.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Services\\Buyer\\EM.Buyer.Domain\\Class1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Buyer\\EM.Buyer.Domain\\Class1.cs",
+              "RelativeToolTip": "Services\\Buyer\\EM.Buyer.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:54:01.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EM.ProductAdmin.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\EM.ProductAdmin.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\EM.ProductAdmin.Infrastructure.csproj",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\EM.ProductAdmin.Infrastructure.csproj",
+              "RelativeToolTip": "Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\EM.ProductAdmin.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T09:48:53.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EM.Seller.Test.csproj",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\Seller\\EM.Seller.Test\\EM.Seller.Test.csproj",
+              "RelativeDocumentMoniker": "Tests\\Seller\\EM.Seller.Test\\EM.Seller.Test.csproj",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\Seller\\EM.Seller.Test\\EM.Seller.Test.csproj",
+              "RelativeToolTip": "Tests\\Seller\\EM.Seller.Test\\EM.Seller.Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T09:45:48.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EM.ProductAdmin.Test.csproj",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\ProductAdmin\\EM.ProductAdmin.Test\\EM.ProductAdmin.Test.csproj",
+              "RelativeDocumentMoniker": "Tests\\ProductAdmin\\EM.ProductAdmin.Test\\EM.ProductAdmin.Test.csproj",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\ProductAdmin\\EM.ProductAdmin.Test\\EM.ProductAdmin.Test.csproj",
+              "RelativeToolTip": "Tests\\ProductAdmin\\EM.ProductAdmin.Test\\EM.ProductAdmin.Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T09:45:41.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\Seller\\EM.Seller.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Tests\\Seller\\EM.Seller.Test\\UnitTest1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\Seller\\EM.Seller.Test\\UnitTest1.cs",
+              "RelativeToolTip": "Tests\\Seller\\EM.Seller.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:45:27.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\ProductAdmin\\EM.ProductAdmin.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Tests\\ProductAdmin\\EM.ProductAdmin.Test\\UnitTest1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\ProductAdmin\\EM.ProductAdmin.Test\\UnitTest1.cs",
+              "RelativeToolTip": "Tests\\ProductAdmin\\EM.ProductAdmin.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:43:59.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\Buyer\\EM.Buyer.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Tests\\Buyer\\EM.Buyer.Test\\UnitTest1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Tests\\Buyer\\EM.Buyer.Test\\UnitTest1.cs",
+              "RelativeToolTip": "Tests\\Buyer\\EM.Buyer.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:42:20.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Seller\\EM.Seller.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Services\\Seller\\EM.Seller.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Seller\\EM.Seller.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Services\\Seller\\EM.Seller.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:38:41.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Seller\\EM.Seller.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Services\\Seller\\EM.Seller.Domain\\Class1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Seller\\EM.Seller.Domain\\Class1.cs",
+              "RelativeToolTip": "Services\\Seller\\EM.Seller.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:37:37.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Services\\ProductAdmin\\EM.ProductAdmin.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:35:38.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\ProductAdmin\\EM.ProductAdmin.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "ProductAdmin\\EM.ProductAdmin.Application\\Class1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\ProductAdmin\\EM.ProductAdmin.Application\\Class1.cs",
+              "RelativeToolTip": "ProductAdmin\\EM.ProductAdmin.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:34:33.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Seller\\EM.Seller.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "Services\\Seller\\EM.Seller.Application\\Class1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\Services\\Seller\\EM.Seller.Application\\Class1.cs",
+              "RelativeToolTip": "Services\\Seller\\EM.Seller.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:33:40.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Dotnet\\mytech\\EventMgmt\\ProductAdmin\\EM.ProductAdmin.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "ProductAdmin\\EM.ProductAdmin.Domain\\Class1.cs",
+              "ToolTip": "D:\\Dotnet\\mytech\\EventMgmt\\ProductAdmin\\EM.ProductAdmin.Domain\\Class1.cs",
+              "RelativeToolTip": "ProductAdmin\\EM.ProductAdmin.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:30:13.588Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

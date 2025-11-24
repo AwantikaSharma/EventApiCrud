@@ -1,0 +1,11 @@
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\bin\Debug\net8.0\EM.Buyer.Domain.deps.json
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\bin\Debug\net8.0\EM.Buyer.Domain.dll
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\bin\Debug\net8.0\EM.Buyer.Domain.pdb
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\obj\Debug\net8.0\EM.Buyer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\obj\Debug\net8.0\EM.Buyer.Domain.AssemblyInfoInputs.cache
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\obj\Debug\net8.0\EM.Buyer.Domain.AssemblyInfo.cs
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\obj\Debug\net8.0\EM.Buyer.Domain.csproj.CoreCompileInputs.cache
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\obj\Debug\net8.0\EM.Buyer.Domain.dll
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\obj\Debug\net8.0\refint\EM.Buyer.Domain.dll
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\obj\Debug\net8.0\EM.Buyer.Domain.pdb
+D:\Dotnet\mytech\EventMgmt\Services\Buyer\EM.Buyer.Domain\obj\Debug\net8.0\ref\EM.Buyer.Domain.dll
